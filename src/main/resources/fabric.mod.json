@@ -1,0 +1,23 @@
+{
+	"schemaVersion": 1,
+	"id": "chunkstretch",
+	"version": "${version}",
+	"name": "ChunkStretch",
+	"description": "Set the server's view distance and simulation distance to any value you want, from a config file. Server-side only.",
+	"authors": [
+		"You"
+	],
+	"license": "MIT",
+	"environment": "server",
+	"entrypoints": {
+		"main": [
+			"com.chunkstretch.ChunkStretch"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
